@@ -3,6 +3,15 @@
 - Textbook:
 Process Control: Modeling, Design, and Simulation
 Wayne Bequette (Publisher: Prentice Hall, 2003)
+-Syllabus:
+1. Physics Based process model
+2. Analysis of dynamic systems
+3. Empirical process modeling
+4. Feedback control and PID control design
+5. Direct Control synthesis
+6. Internal model control
+7. Feedforward/ cascade control
+8. Statistical Process control
 
 - Definition:
 What is a Mathematical Model? > A model is an abstraction of reality! /  George E. P. Box(1976): All models are wrong, but some are useful
