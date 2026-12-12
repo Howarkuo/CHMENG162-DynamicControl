@@ -48,6 +48,13 @@ Mathematical description of the transient (unsteady state) behavior of a process
 ( **deviation terms, steady-state quantities, reaction sensitivty, Linearized dynamics, Matrix elements, Input coefficient, State space form**)
 
 - Objective :  deviation from the desired operating point to approach zero:
+
+$$
+[boxed{
+M_bC_{p,b}\frac{d\Delta T_b}{dt}
+=\Delta Q_{ohm}+\Delta Q_{rxn}-\Delta Q_{transfer}}]
+$$
+
 $[boxed{\Delta T_b\rightarrow 0}]$ , which is equivalent to  $[T_b\rightarrow\overline T_b]$
 
 #### Heat Transfer Equation used for bioreactor temperature balance 
