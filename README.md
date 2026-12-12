@@ -46,6 +46,17 @@ Mathematical description of the transient (unsteady state) behavior of a process
 7. Classify input as Distrurbance Variables I(What effect outcome but I cannot control)or Manipulate variable (What can I do to controk)
 8. Obtain linear description of the process dynamics around desired steady-state opereating point. Express the model in terms of state-space mode, where the input , state and output variables are defined in terms of deviation terms.
 ( **deviation terms, steady-state quantities, reaction sensitivty, Linearized dynamics, Matrix elements, Input coefficient, State space form**)
+
+#### Heat Transfer Equation used for bioreactor temperature balance 
+
+$$Q = U \cdot A \cdot \Delta T_{\text{lm}}$$
+
+* **$Q$**: Heat transfer rate ($\text{W}$ or $\text{Btu/hr}$).
+* **$U$**: Overall heat transfer coefficient ($\text{W/m}^2\cdot\text{K}$ or $\text{Btu/hr}\cdot\text{ft}^2\cdot^\circ\text{F}$).
+* **$A$**: Active heat transfer area between the jacket and vessel ($\text{m}^2$ or $\text{ft}^2$).
+* **$\Delta T_{\text{lm}}$**: Log mean temperature difference between the heating medium and the vessel contents. For a constant-temperature (isothermal) heating medium like condensing steam at $T_s$, $\Delta T$ simplifies to:
+
+$$\Delta T = T_s - T(t)$$
 - **Close loop Feedback Control of liquid level** : measure CV height <img width="685" height="404" alt="Screenshot 2026-09-22 at 3 27 42 PM" src="https://github.com/user-attachments/assets/fe7a159d-dab3-4dec-88bc-2aca3bd83258" />
 
 $$u(t) = \underbrace{\bar{u}}_{\text{baseline MV}} + \underbrace{K(y_{SP} - y(t))}_{\text{correction/ error}}$$
