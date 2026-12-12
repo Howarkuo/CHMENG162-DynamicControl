@@ -47,6 +47,9 @@ Mathematical description of the transient (unsteady state) behavior of a process
 8. Obtain linear description of the process dynamics around desired steady-state opereating point. Express the model in terms of state-space mode, where the input , state and output variables are defined in terms of deviation terms.
 ( **deviation terms, steady-state quantities, reaction sensitivty, Linearized dynamics, Matrix elements, Input coefficient, State space form**)
 
+- Objective :  deviation from the desired operating point to approach zero:
+$[boxed{\Delta T_b\rightarrow 0}]$ , which is equivalent to  $[T_b\rightarrow\overline T_b]$
+
 #### Heat Transfer Equation used for bioreactor temperature balance 
 
 $$Q = U \cdot A \cdot \Delta T_{\text{lm}}$$
